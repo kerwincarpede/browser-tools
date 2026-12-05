@@ -17,11 +17,11 @@
   "license": "MIT",
   "devDependencies": {
     "@mermaid-js/mermaid-zenuml": "1.0.1",
-    "@types/chrome": "^0.3.7",
-    "dompurify": "3.4.18",
+    "@types/chrome": "^0.3.9",
+    "dompurify": "3.5.0",
     "esbuild": "^0.28.2",
-    "mermaid": "12.3.0",
-    "playwright": "^1.65.1",
+    "mermaid": "12.4.1",
+    "playwright": "^1.65.2",
     "typescript": "^7.0.2"
   },
   "private": true,
